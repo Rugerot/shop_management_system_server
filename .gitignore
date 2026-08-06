@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+dist/
+out/
+nbproject/private/
+
+# Compiled classes
+*.class
+
+# Log files
+*.log
+
+# IDE specific files
+ShopMgtSystemServer26858.iml
+.idea/
+
+# OS specific files
+.DS_Store
+Thumbs.db
